@@ -1,0 +1,10 @@
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+*.pyc
+*.pkl
+*.csv~
+amazon_analysis_venv/
+venv/
+.env/
+*.csv
